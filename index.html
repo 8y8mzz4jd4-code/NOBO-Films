@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="NOBO Films — independent filmmaking. Your vision, in motion.">
+  <title>NOBO Films — Document Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top">NOBO<span>®</span></a>
+    <nav class="nav" id="nav">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Start a project <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">MENU</button>
+  </header>
+
+  <main id="top">
+    <!-- The first screen is intentionally portfolio-first: visitors see the films immediately. -->
+    <section class="opening">
+      <div class="opening-top">
+        <p class="eyebrow"><span class="dot"></span> Independent filmmaker · Belgium / Luxembourg</p>
+        <p class="eyebrow">Selected work / 2026</p>
+      </div>
+      <div class="opening-title">
+        <h1>YOUR VISION<span class="period">.</span><br><span class="outline">IN MOTION.</span></h1>
+        <p>Films made around people, places<br>and the moments that matter.</p>
+      </div>
+
+      <section class="work" id="work" aria-label="Selected film portfolio">
+        <div class="work-heading">
+          <span class="eyebrow">A few things I've made</span>
+          <div class="carousel-controls">
+            <span class="counter"><b id="current">01</b> / <span id="total">06</span></span>
+            <button class="arrow prev" aria-label="Previous projects">←</button>
+            <button class="arrow next" aria-label="Next projects">→</button>
+          </div>
+        </div>
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="track">
+            <a class="film-card featured" href="#" data-video="" data-category="EVENT FILM" data-title="The atmosphere">
+              <div class="film-frame frame-one"><span class="placeholder-mark">01</span><span class="play">↗</span><span class="frame-caption">VIDEO PLACEHOLDER</span></div>
+              <div class="film-info"><h2>The atmosphere</h2><span>Event film</span></div>
+            </a>
+            <a class="film-card" href="#" data-video="" data-category="WEDDING FILM" data-title="A day to remember">
+              <div class="film-frame frame-two"><span class="placeholder-mark">02</span><span class="play">↗</span><span class="frame-caption">VIDEO PLACEHOLDER</span></div>
+              <div class="film-info"><h2>A day to remember</h2><span>Wedding</span></div>
+            </a>
+            <a class="film-card" href="#" data-video="" data-category="COMMERCIAL" data-title="Made with intention">
+              <div class="film-frame frame-three"><span class="placeholder-mark">03</span><span class="play">↗</span><span class="frame-caption">VIDEO PLACEHOLDER</span></div>
+              <div class="film-info"><h2>Made with intention</h2><span>Commercial</span></div>
+            </a>
+            <a class="film-card" href="#" data-video="" data-category="MUSIC / LIVE" data-title="Behind the sound">
+              <div class="film-frame frame-four"><span class="placeholder-mark">04</span><span class="play">↗</span><span class="frame-caption">VIDEO PLACEHOLDER</span></div>
+              <div class="film-info"><h2>Behind the sound</h2><span>Music & live</span></div>
+            </a>
+            <a class="film-card" href="#" data-video="" data-category="SPORTS FILM" data-title="Beyond the limit">
+              <div class="film-frame frame-five"><span class="placeholder-mark">05</span><span class="play">↗</span><span class="frame-caption">VIDEO PLACEHOLDER</span></div>
+              <div class="film-info"><h2>Beyond the limit</h2><span>Sports</span></div>
+            </a>
+            <a class="film-card" href="#" data-video="" data-category="AFTERMOVIE" data-title="In the moment">
+              <div class="film-frame frame-six"><span class="placeholder-mark">06</span><span class="play">↗</span><span class="frame-caption">VIDEO PLACEHOLDER</span></div>
+              <div class="film-info"><h2>In the moment</h2><span>Aftermovie</span></div>
+            </a>
+          </div>
+        </div>
+        <div class="drag-hint"><span>DRAG TO EXPLORE</span><span class="drag-line"></span><span>01 — 06</span></div>
+      </section>
+      <div class="opening-bottom"><span>NOBO FILMS — DOCUMENT LIFE</span><a href="#camera">Scroll to discover ↓</a></div>
+    </section>
+
+    <!-- Scroll-linked camera build: separate from the portfolio so it never blocks the work. -->
+    <section class="camera-story" id="camera">
+      <div class="camera-sticky">
+        <div class="camera-copy">
+          <p class="eyebrow">The craft / the process</p>
+          <h2>Every frame<br>starts with<br><span>an idea.</span></h2>
+          <p class="camera-description">A vision takes shape one detail at a time. Scroll to build the tool that brings it to life.</p>
+          <span class="camera-progress-label"><b id="progressNumber">00</b> / 100 — BUILDING THE FRAME</span>
+        </div>
+        <div class="camera-art" aria-label="An illustrated cinema camera assembles as you scroll">
+          <svg viewBox="0 0 760 510" role="img" aria-labelledby="cameraTitle">
+            <title id="cameraTitle">Cinema camera assembly illustration</title>
+            <defs>
+              <linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#eeeeea"/><stop offset=".48" stop-color="#777772"/><stop offset="1" stop-color="#252525"/></linearGradient>
+              <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#111"/><stop offset=".5" stop-color="#777"/><stop offset="1" stop-color="#171717"/></linearGradient>
+            </defs>
+            <g class="cam-part part-body">
+              <path d="M170 185 L505 185 Q526 185 526 206 L526 356 Q526 378 505 378 L170 378 Q148 378 148 356 L148 207 Q148 185 170 185Z" fill="#171717" stroke="#aaa" stroke-width="2"/>
+              <path d="M181 203 H492 V360 H181Z" fill="none" stroke="#555"/>
+              <path d="M200 220 H320 V343 H200Z" fill="#202020" stroke="#555"/>
+              <text x="260" y="286" text-anchor="middle" fill="#eee" font-size="24" font-family="Arial" letter-spacing="5">NOBO</text>
+              <circle cx="465" cy="228" r="8" fill="#bbb"/><circle cx="465" cy="256" r="5" fill="#777"/>
+              <path d="M165 378 L165 397 H509 L509 378" fill="none" stroke="#777" stroke-width="3"/>
+            </g>
+            <g class="cam-part part-top">
+              <path d="M235 185 L254 145 H410 L430 185Z" fill="#202020" stroke="#aaa" stroke-width="2"/>
+              <path d="M285 145 L295 115 H372 L385 145Z" fill="#151515" stroke="#777" stroke-width="2"/>
+              <path d="M300 115 H365" stroke="#aaa" stroke-width="3"/>
+            </g>
+            <g class="cam-part part-handle">
+              <path d="M425 178 V137 Q425 120 442 120 H495 Q511 120 511 137 V178" fill="none" stroke="url(#metal)" stroke-width="13"/>
+              <path d="M442 120 V104 H492 V120" fill="#222" stroke="#aaa" stroke-width="2"/>
+            </g>
+            <g class="cam-part part-lens">
+              <path d="M526 224 H625 L656 247 V316 L625 340 H526Z" fill="#202020" stroke="#aaa" stroke-width="2"/>
+              <path d="M558 214 H626 L650 236 V327 L626 350 H558Z" fill="#111" stroke="#777" stroke-width="3"/>
+              <ellipse cx="656" cy="282" rx="34" ry="48" fill="#0b0b0b" stroke="#aaa" stroke-width="3"/>
+              <ellipse cx="663" cy="282" rx="23" ry="36" fill="url(#glass)" stroke="#555" stroke-width="2"/>
+              <ellipse cx="670" cy="282" rx="9" ry="18" fill="#aaa" opacity=".45"/>
+            </g>
+            <g class="cam-part part-matte">
+              <path d="M685 228 L726 207 V357 L685 336Z" fill="#181818" stroke="#aaa" stroke-width="2"/>
+              <path d="M699 218 V346 M712 213 V351" stroke="#555" stroke-width="2"/>
+            </g>
+            <g class="cam-part part-monitor">
+              <path d="M145 235 L90 210 V350 L145 326Z" fill="#171717" stroke="#aaa" stroke-width="2"/>
+              <path d="M91 210 L53 190 V369 L91 350Z" fill="#111" stroke="#777" stroke-width="2"/>
+              <rect x="61" y="222" width="23" height="116" fill="#252525" stroke="#555"/>
+            </g>
+            <g class="cam-part part-details" fill="none" stroke="#aaa" stroke-width="2">
+              <path d="M213 397 V422 H463 V397"/><path d="M280 422 V444 M395 422 V444"/>
+              <circle cx="220" cy="160" r="4" fill="#ddd"/><circle cx="452" cy="164" r="4" fill="#ddd"/>
+              <path d="M530 200 H610 M530 365 H610"/>
+            </g>
+            <g class="cam-part part-lines" stroke="#666" fill="none" stroke-width="1">
+              <path d="M30 465 H730"/><path d="M380 40 V470" stroke-dasharray="3 9" opacity=".4"/>
+              <path d="M50 80 H150 M610 80 H710"/>
+            </g>
+          </svg>
+          <span class="camera-side-note">FIG. 01 — THE IMAGE MAKER</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <p class="eyebrow">A point of view</p>
+      <h2>You bring the vision.<br><span>I bring it to life.</span></h2>
+      <p class="manifesto-foot">Not just documenting what happens. Finding the feeling, the details and the story that make it yours.</p>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="portrait-placeholder"><span>PORTRAIT<br>GOES HERE</span><small>NOAH / FILMMAKER</small></div>
+      <div class="about-copy">
+        <p class="eyebrow">Behind the camera / 01</p>
+        <h2>Hi, I'm<br>Noah<span>.</span></h2>
+        <p>I'm an independent filmmaker and the person behind NOBO Films. I collaborate with people, brands and communities to turn ideas into visual stories with character.</p>
+        <p>From the energy of a live event to the quieter, once-in-a-lifetime moments of a wedding, I care about the details that make every story yours. The goal isn't just to capture what happened — it's to make you feel it again.</p>
+        <a class="text-link" href="#contact">Let's make something meaningful ↗</a>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="services">
+      <div class="section-title"><p class="eyebrow">What I do / 02</p><h2>Made around<br>your vision.</h2></div>
+      <div class="service-list">
+        <div><span>01</span><h3>Weddings</h3><p>Honest films of once-in-a-lifetime days.</p></div>
+        <div><span>02</span><h3>Events & aftermovies</h3><p>The energy, the people, the moments.</p></div>
+        <div><span>03</span><h3>Commercial</h3><p>Stories that bring brands to life.</p></div>
+        <div><span>04</span><h3>Music & live</h3><p>Performance, atmosphere and identity.</p></div>
+        <div><span>05</span><h3>Sports & documentary</h3><p>Movement, discipline and human stories.</p></div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <p class="eyebrow">Have a story to tell? / 03</p>
+      <h2>Let's make<br>it <span>real.</span></h2>
+      <div class="contact-bottom">
+        <a class="email-link" href="mailto:hello@nobofilms.com">hello@nobofilms.com ↗</a>
+        <div class="social-links"><a href="#" data-social="instagram">Instagram ↗</a><a href="#" data-social="youtube">YouTube ↗</a></div>
+      </div>
+      <p class="contact-note">Belgium · Luxembourg · Available worldwide</p>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#top">NOBO<span>®</span></a><span>DOCUMENT LIFE.</span><span>© <b id="year"></b> NOBO FILMS</span><a href="#top">BACK TO TOP ↑</a></footer>
+
+  <dialog class="video-modal" id="videoModal">
+    <button class="modal-close" aria-label="Close video">CLOSE ✕</button>
+    <div class="modal-content" id="modalContent"></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
