@@ -40,33 +40,6 @@
   viewport.addEventListener('pointerup', endDrag);
   viewport.addEventListener('pointercancel', endDrag);
 
-  // Scroll-linked camera assembly. Each component arrives at a different point in the scroll sequence.
-  const cameraSection = document.querySelector('.camera-story');
-  const parts = [
-    ['.part-body', 0.00, 0.10], ['.part-top', 0.10, 0.25], ['.part-handle', 0.24, 0.39],
-    ['.part-lens', 0.37, 0.56], ['.part-matte', 0.52, 0.66], ['.part-monitor', 0.64, 0.78],
-    ['.part-details', 0.76, 0.90], ['.part-lines', 0.86, 1.00]
-  ];
-  const progressNumber = document.querySelector('#progressNumber');
-  function updateCamera() {
-    const rect = cameraSection.getBoundingClientRect();
-    const available = cameraSection.offsetHeight - window.innerHeight;
-    const progress = Math.max(0, Math.min(1, -rect.top / available));
-    progressNumber.textContent = String(Math.round(progress * 100)).padStart(2, '0');
-    parts.forEach(([selector, from, to]) => {
-      const p = Math.max(0, Math.min(1, (progress - from) / (to - from)));
-      const el = document.querySelector(selector);
-      el.style.opacity = selector === '.part-body' ? '1' : String(p);
-      const initial = getComputedStyle(el).transform;
-      if (selector !== '.part-body') {
-        el.style.transform = `translate3d(0,${(1-p)*24}px,0) scale(${0.94 + p*0.06})`;
-      }
-    });
-  }
-  window.addEventListener('scroll', updateCamera, {passive:true});
-  window.addEventListener('resize', updateCamera);
-  updateCamera();
-
   // Project cards accept YouTube, Vimeo or direct MP4 links through data-video.
   const modal = document.querySelector('#videoModal');
   const modalContent = document.querySelector('#modalContent');
